@@ -1,5 +1,3 @@
-# Welcome to the NorESMValTool wiki!
-
 ## About
 
 NorESMValTool is an extension of the ESMValTool for NorESM. It includes tools for CMOR-ization of NorESM output and other scripts that help NorESM users to use and develop the ESMValTool on national resources.  
